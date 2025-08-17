@@ -1,5 +1,5 @@
 //criando types personalizados para Naipe e Valor
-export type Naipe = "♠" | "♥" | "♦" | "♣";
+export type Naipe = "♠️" | "♥️" | "♦️" | "♣️";
 export type Valor =
   | "A"
   | "2"

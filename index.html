@@ -1,12 +1,54 @@
-<!doctype html>
-<html lang="pt-br">
+<!DOCTYPE html>
+<html lang="pt-BR">
   <head>
     <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <script type="module" src="/src/main.ts"></script>
     <title>ICElatro</title>
+    <link rel="stylesheet" href="src/style.css" />
+    <link rel="icon" type="image/x-icon" href="src/imagem/ICElatro_Logo_Clean_NoBg.png">
+    <script type="module" src="/src/main.ts"></script>
   </head>
   <body>
+    <div id="controle-volume" >
+      <label for="volumeRange" style="color: white;">🔊</label>
+      <input type="range" id="volumeRange" min="0" max="1" step="0.01" value="0.5">
+    </div>
+
+    <div class = "mesa"></div>
+     
+    <img src = "src/imagem/ICElatro_Logo_Clean_NoBg.png" class = "logo-central">
+    <div id = "conteudoJogo">
+    <section id="painel">
+      <div><strong>Rodada:</strong> <span id="rodada">1</span></div>
+      <div><strong>Pontuação:</strong> <span id="pontuacao">0</span></div>
+      <div><strong>Meta:</strong> <span id="meta">100</span></div>
+      <div><strong>Jogadas Restantes:</strong> <span id="jogadas">4</span></div>
+      <div><strong>Descartes Restantes:</strong> <span id="descartes">3</span></div>
+    </section>
+    </div>
+
+    <section id="mao" class="mao"></section>
+
+    <div id="botoes">
+      <button id="jogar">Jogar</button>
+      <button id="descartar">Descartar</button>
+    </div>
+
+    <div id="derrota" class="overlay-derrota" style="display: none;">
+    <div class="mensagem-derrota">
+      <h2>Você perdeu!</h2>
+      <p>Não atingiu a meta desta rodada.</p>
+      <button id="reiniciar">Tentar Novamente</button>
+    </div>
+     </div>
+
+     <div id="vitoria" class="overlay-vitoria" style="display: none;">
+    <div class="mensagem-vitoria">
+      <h3>Você ganhou!</h3>
+      <p>Atingiu a meta desta rodada.</p>
+      <button id="novaRodada">Proxima Rodada</button>
+    </div>
+  </div>
+    <ice-mensagem id = "mensagem"></ice-mensagem>
+    <ice-regra ></ice-regra>
   </body>
 </html>

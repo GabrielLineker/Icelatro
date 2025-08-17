@@ -36,3 +36,13 @@ Planejamento da visualização:
 
 ideia de plano de fundo
 ![Inicio do sonho](imagem_conceitual/plano_visual_do_jogo_icelatro.png)
+
+
+Correções a ser feito: cartas dependentes do botão nova rodada, fim de jogo melhor, cor de naipe, melhor criação carta, limpar código lixo.
+Sound Effect by <a href="https://pixabay.com/pt/users/freesound_community-46691455/?utm_source=link-attribution&utm_medium=referral&utm_campaign=music&utm_content=91468">freesound_community</a> from <a href="https://pixabay.com//?utm_source=link-attribution&utm_medium=referral&utm_campaign=music&utm_content=91468">Pixabay</a>
+
+Music by <a href="https://pixabay.com/pt/users/magiaz-10236927/?utm_source=link-attribution&utm_medium=referral&utm_campaign=music&utm_content=365846">Mauricio Póvoa</a> from <a href="https://pixabay.com//?utm_source=link-attribution&utm_medium=referral&utm_campaign=music&utm_content=365846">Pixabay</a>
+
+Sound Effect by <a href="https://pixabay.com/pt/users/astralsynthesizer-50776509/?utm_source=link-attribution&utm_medium=referral&utm_campaign=music&utm_content=358777">Sarah H</a> from <a href="https://pixabay.com/sound-effects//?utm_source=link-attribution&utm_medium=referral&utm_campaign=music&utm_content=358777">Pixabay</a>
+
+Sound Effect by <a href="https://pixabay.com/pt/users/qbertapply-47746050/?utm_source=link-attribution&utm_medium=referral&utm_campaign=music&utm_content=278635">Qbertapply</a> from <a href="https://pixabay.com/sound-effects//?utm_source=link-attribution&utm_medium=referral&utm_campaign=music&utm_content=278635">Pixabay</a>

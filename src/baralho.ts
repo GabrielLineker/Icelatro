@@ -3,6 +3,7 @@ import type { Naipe, Valor } from "./carta.js";
 
 export class Baralho {
   private cartas: Carta[] = [];
+  private numeroDeEmbaralhamentos: number = 7;
 
   constructor() {
     this.criaBaralho();
@@ -10,7 +11,7 @@ export class Baralho {
   }
 
   private criaBaralho(): void {
-    const naipes: Naipe[] = ["♠", "♥", "♦", "♣"];
+    const naipes: Naipe[] = ["♠️", "♥️", "♦️", "♣️"];
     const valores: Valor[] = [
       "2",
       "3",
@@ -38,12 +39,14 @@ export class Baralho {
 
   // Metodo q vai embaralhar as cartas
   private embaralhar(): void {
-    for (let i = this.cartas.length - 1; i > 0; i--) {
-      const j = Math.floor(Math.random() * (i + 1)); // Gera um numero aleatório;
-      const aux = this.cartas[i];
-      this.cartas[i] = this.cartas[j];
-      this.cartas[j] = aux; // Tipo um swap das cartas no vetor
-    }
+    for(let k = 0; k < this.numeroDeEmbaralhamentos; k++){
+      for (let i = this.cartas.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1)); // Gera um numero aleatório;
+          const aux = this.cartas[i];
+          this.cartas[i] = this.cartas[j];
+          this.cartas[j] = aux; // Tipo um swap das cartas no vetor
+      }
+  }
   }
 
   //Metodo para sacar cartas de forma segura do baralho
